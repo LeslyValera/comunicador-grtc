@@ -1,0 +1,9 @@
+# Contraseñas y configuración local
+.env
+*.local
+application-local.properties
+
+# Sistema y editores
+Thumbs.db
+.DS_Store
+.vscode/
