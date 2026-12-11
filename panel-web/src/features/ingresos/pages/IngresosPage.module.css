@@ -1,0 +1,7 @@
+.hora {
+  font-variant-numeric: tabular-nums;
+}
+
+.sinDato {
+  color: var(--color-texto-tenue);
+}

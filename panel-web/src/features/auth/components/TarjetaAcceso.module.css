@@ -1,0 +1,46 @@
+.pagina {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+.tarjeta {
+  width: 100%;
+  max-width: 440px;
+  border-radius: 16px;
+}
+
+.cabecera {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.logo {
+  display: inline-grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  background: var(--color-azul);
+  color: var(--color-blanco);
+}
+
+.titulo {
+  margin: 0;
+  color: var(--color-azul);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.33;
+}
+
+.aviso,
+.avisoTexto {
+  font-size: 13px;
+}
+
+.aviso {
+  margin: 16px 0 0;
+  text-align: center;
+}

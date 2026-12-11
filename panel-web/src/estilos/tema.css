@@ -1,0 +1,26 @@
+:root {
+  --color-azul: #0f2942;
+  --color-azul-claro: #15324f;
+  --color-naranja: #c2410c;
+  --color-ambar: #f59e0b;
+  --color-fondo: #f4f6f8;
+  --color-fondo-icono: #e6ecf3;
+  --color-borde: #e2e6ea;
+  --color-texto-secundario: #6b7280;
+  --color-texto-tenue: #9ca3af;
+  --color-blanco: #fff;
+  --color-blanco-suave: rgba(255, 255, 255, 0.7);
+  --color-blanco-boton: rgba(255, 255, 255, 0.8);
+
+  --color-exito: #16a34a;
+  --color-exito-fondo: #d1fae5;
+  --color-exito-texto: #065f46;
+  --color-peligro: #dc2626;
+  --color-aviso-fondo: #fef3c7;
+  --color-aviso-texto: #92400e;
+}
+
+body {
+  margin: 0;
+  background: var(--color-fondo);
+}

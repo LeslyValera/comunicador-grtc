@@ -1,0 +1,14 @@
+package pe.gob.grtc.comunicador.voz.dto;
+
+public enum TipoAviso {
+    TURNO_TOMADO,
+    TURNO_LIBRE,
+    TURNO_REVOCADO,
+    ALERTA,
+    LLAMADA_ENTRANTE,
+    LLAMADA_ACEPTADA,
+    LLAMADA_RECHAZADA,
+    LLAMADA_FINALIZADA,
+    CANALES_ACTUALIZADOS,
+    CUENTA_BLOQUEADA
+}

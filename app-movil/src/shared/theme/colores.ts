@@ -1,0 +1,42 @@
+export const COLORES = {
+  fondo: '#0B1F33',
+  superficie: '#15324F',
+  avatar: '#1E3F5E',
+  textoSecundario: '#A8B2BD',
+  borde: '#2A3A4A',
+
+  fondoClaro: '#F4F6F8',
+  tarjeta: '#FFFFFF',
+  superficieClara: '#E6ECF3',
+  textoOscuro: '#0B1F33',
+  textoGris: '#6B7280',
+  bordeClaro: '#E5E7EB',
+
+  marcaNaranja: '#F4821E',
+  marcaAzul: '#0A1628',
+
+  textoEtiqueta: '#374151',
+  textoCampo: '#111827',
+  fondoCampo: '#F9FAFB',
+  bordeCampo: '#D1D5DB',
+
+  naranja: '#F59E0B',
+  naranjaOscuro: '#C2410C',
+  ambarFondo: '#FEF3C7',
+  ambarTexto: '#D97706',
+  rojo: '#EF4444',
+  rojoTexto: '#C62828',
+  verde: '#22C55E',
+  verdeTexto: '#15803D',
+  verdeFondo: '#DCFCE7',
+  gris: '#5F6B7A',
+  grisClaro: '#9CA3AF',
+  blanco: '#FFFFFF',
+  negro: '#000000',
+
+  velo: 'rgba(11,31,51,0.55)',
+  haloHablar: 'rgba(245,158,11,0.18)',
+  haloHablando: 'rgba(239,68,68,0.25)',
+  haloRecibiendo: 'rgba(34,197,94,0.18)',
+  haloEspera: 'rgba(95,107,122,0.15)',
+} as const;

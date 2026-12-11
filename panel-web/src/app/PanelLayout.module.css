@@ -1,0 +1,89 @@
+.layout {
+  min-height: 100vh;
+}
+
+.sider {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.siderContenido {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 16px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 8px 24px;
+}
+
+.marcaIcono {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--color-blanco);
+  color: var(--color-azul);
+}
+
+.marcaTexto {
+  line-height: 1.3;
+}
+
+.marcaNombre {
+  color: var(--color-blanco);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.marcaDetalle {
+  color: var(--color-blanco-suave);
+  font-size: 12px;
+}
+
+.menu {
+  flex: 1;
+}
+
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--color-azul-claro);
+}
+
+.usuarioAvatar {
+  flex-shrink: 0;
+  background: var(--color-ambar);
+  color: var(--color-azul);
+  font-weight: 600;
+}
+
+.usuarioDatos {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.usuarioNombre {
+  display: block;
+  color: var(--color-blanco);
+  font-weight: 600;
+}
+
+.usuarioRol {
+  color: var(--color-blanco-suave);
+  font-size: 12px;
+}
+
+.contenido {
+  padding: 32px;
+}

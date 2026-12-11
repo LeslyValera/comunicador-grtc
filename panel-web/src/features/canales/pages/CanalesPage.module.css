@@ -1,0 +1,190 @@
+/* Contenedor de dos columnas: lista de canales | detalle del canal */
+.split {
+  display: flex;
+  min-height: 560px;
+  overflow: hidden;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  background: var(--color-blanco);
+}
+
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 4px;
+  width: 300px;
+  max-height: calc(100vh - 200px);
+  padding: 8px;
+  overflow-y: auto;
+  border-right: 1px solid var(--color-borde);
+}
+
+.listaMensaje {
+  padding: 16px;
+  color: var(--color-texto-tenue);
+  font-size: 13px;
+  text-align: center;
+}
+
+.tarjeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.tarjeta:hover {
+  background: var(--color-fondo);
+}
+
+.tarjetaActiva,
+.tarjetaActiva:hover {
+  border-color: var(--color-azul);
+  background: var(--color-fondo-icono);
+}
+
+.tarjetaIcono {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  background: var(--color-fondo-icono);
+  color: var(--color-azul);
+}
+
+.tarjetaActiva .tarjetaIcono {
+  background: var(--color-azul);
+  color: var(--color-blanco);
+}
+
+.tarjetaContenido {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.tarjetaNombre,
+.tarjetaDescripcion {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.tarjetaNombre {
+  color: var(--color-azul);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tarjetaDescripcion {
+  color: var(--color-texto-secundario);
+  font-size: 12px;
+}
+
+.tagEstado {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.detalle {
+  flex: 1;
+  min-width: 0;
+  max-height: calc(100vh - 200px);
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.vacio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 100%;
+  color: var(--color-texto-tenue);
+}
+
+.vacioIcono {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: var(--color-fondo-icono);
+}
+
+/* En columna flex los márgenes de las secciones no se colapsan entre sí. */
+.detalleContenido {
+  display: flex;
+  flex-direction: column;
+}
+
+.cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.canal {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+}
+
+.canalIcono {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: var(--color-fondo-icono);
+  color: var(--color-azul);
+}
+
+.canalNombre {
+  color: var(--color-azul);
+  font-weight: 600;
+}
+
+.canalDescripcion {
+  color: var(--color-texto-tenue);
+  font-size: 13px;
+}
+
+.seccion {
+  margin-top: 20px;
+}
+
+.subtitulo {
+  margin: 0 0 12px;
+  color: var(--color-azul);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.asignar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.selector {
+  flex: 1;
+}

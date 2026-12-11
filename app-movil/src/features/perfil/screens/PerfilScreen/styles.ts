@@ -1,0 +1,45 @@
+import { StyleSheet } from 'react-native';
+import { COLORES, ESPACIO, PESO, RADIO, TAMANO_LETRA } from '@/shared/theme';
+
+export const s = StyleSheet.create({
+  contenedor: { flex: 1, backgroundColor: COLORES.fondoClaro },
+  contenido: { paddingHorizontal: ESPACIO[4], paddingBottom: ESPACIO[6] },
+  titulo: { marginLeft: ESPACIO[1], marginBottom: ESPACIO[4] },
+  filaUsuario: { flexDirection: 'row', alignItems: 'center', gap: ESPACIO[4] },
+  datos: { flex: 1 },
+  nombre: { fontSize: TAMANO_LETRA.xl, fontWeight: PESO.seminegrita, color: COLORES.textoOscuro },
+  detalle: { fontSize: TAMANO_LETRA.sm, color: COLORES.textoGris, marginTop: ESPACIO[0.5] },
+  separador: { height: 1, backgroundColor: COLORES.bordeClaro, marginVertical: ESPACIO[3] },
+  filaDato: { flexDirection: 'row', alignItems: 'center', gap: ESPACIO[2.5], paddingVertical: ESPACIO[1.5] },
+  etiquetaDato: { fontSize: TAMANO_LETRA.sm, color: COLORES.textoGris, width: 40 },
+  valorDato: { flex: 1, fontSize: TAMANO_LETRA.md, color: COLORES.textoOscuro, textAlign: 'right' },
+  seccion: {
+    fontSize: TAMANO_LETRA.sm,
+    fontWeight: PESO.seminegrita,
+    color: COLORES.textoOscuro,
+    marginLeft: ESPACIO[1],
+    marginTop: ESPACIO[2],
+    marginBottom: ESPACIO[2],
+  },
+  segmentado: {
+    flexDirection: 'row',
+    borderWidth: 1,
+    borderColor: COLORES.grisClaro,
+    borderRadius: RADIO.md,
+    overflow: 'hidden',
+  },
+  opcion: {
+    flex: 1,
+    flexDirection: 'row',
+    justifyContent: 'center',
+    alignItems: 'center',
+    gap: ESPACIO[1.5],
+    paddingVertical: 11,
+  },
+  opcionActiva: { backgroundColor: COLORES.superficieClara },
+  textoOpcion: { fontSize: TAMANO_LETRA.md, color: COLORES.textoOscuro },
+  textoOpcionActiva: { fontWeight: PESO.seminegrita },
+  aclaracion: { fontSize: TAMANO_LETRA.xs, color: COLORES.textoGris, marginTop: ESPACIO[2.5], lineHeight: 17 },
+  salir: { flexDirection: 'row', alignItems: 'center', gap: ESPACIO[2.5], marginTop: ESPACIO[3] },
+  textoSalir: { fontSize: TAMANO_LETRA.base, color: COLORES.rojoTexto, fontWeight: PESO.medio },
+});

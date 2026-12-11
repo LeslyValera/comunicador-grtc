@@ -1,0 +1,63 @@
+.indicador {
+  border-radius: 12px;
+}
+
+.cabecera {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.icono {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+}
+
+.iconoCuentas {
+  background: var(--color-fondo-icono);
+  color: var(--color-azul);
+}
+
+.iconoConectados {
+  background: var(--color-exito-fondo);
+  color: var(--color-exito-texto);
+}
+
+.iconoCanales {
+  background: var(--color-aviso-fondo);
+  color: var(--color-aviso-texto);
+}
+
+.titulo {
+  color: var(--color-texto-secundario);
+  font-weight: 500;
+}
+
+.desglose {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.activas {
+  color: var(--color-exito);
+}
+
+.bloqueadas {
+  color: var(--color-peligro);
+}
+
+.info {
+  color: var(--color-texto-tenue);
+}
+
+.tiempoReal {
+  color: var(--color-texto-secundario);
+  font-size: 12px;
+}

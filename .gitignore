@@ -7,3 +7,5 @@ application-local.properties
 Thumbs.db
 .DS_Store
 .vscode/
+# Configuración de los IDE
+.idea/
