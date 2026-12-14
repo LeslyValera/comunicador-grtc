@@ -1,0 +1,32 @@
+# Plantilla de configuración del backend (sin contraseñas reales).
+#
+# Cómo usarla:
+#   - En desarrollo: copiarla a src/main/resources/application-local.properties
+#   - En el servidor: copiarla junto al .jar con el nombre application-local.properties
+# Luego completar cada valor. Ese archivo nunca se sube a GitHub.
+# Instrucciones completas: docs/despliegue/Guia_Despliegue.md
+
+# --- Base de datos (SQL Server) ---
+# Cambiar "localhost" si SQL Server está en otro equipo.
+spring.datasource.url=jdbc:sqlserver://localhost:1433;databaseName=db_comunicador;encrypt=true;trustServerCertificate=true
+spring.datasource.username=db_user
+# Contraseña del usuario db_user de SQL Server.
+spring.datasource.password=
+
+# --- Inicio de sesión (JWT) ---
+# Texto aleatorio de 32 caracteres o más. Generar uno nuevo por servidor.
+app.jwt.secreto=
+
+# --- Panel web (CORS) ---
+# Dirección exacta donde se abre el panel. Varias, separadas por coma.
+# Ejemplo en servidor: https://comunicador.grtc.gob.pe
+app.cors.origenes=http://localhost:5173
+
+# --- Servidor de voz (LiveKit) ---
+# Dirección que usa el celular para conectarse a la voz (wss:// en el servidor).
+livekit.url-publica=ws://localhost:7880
+# Dirección que usa el backend para hablar con LiveKit (normalmente local).
+livekit.url-api=http://localhost:7880
+# Deben ser las mismas claves configuradas en el archivo de LiveKit (livekit.yaml).
+livekit.api-key=
+livekit.api-secret=
