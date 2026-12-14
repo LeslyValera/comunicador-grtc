@@ -41,6 +41,7 @@
       ]
     },
     "plugins": [
+      "./plugins/compilacion-cxx-corta",
       "expo-router",
       "expo-secure-store",
       [

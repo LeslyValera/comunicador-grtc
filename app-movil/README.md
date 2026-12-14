@@ -80,6 +80,10 @@ npx expo run:android
 ```
 
 Para trabajar después solo con Metro: `npx expo start --dev-client`.
+
+Rutas largas en Windows: el plugin `plugins/compilacion-cxx-corta.js` (registrado en `app.json`) hace que el C++
+de la app y de las librerías se compile en `C:\Users\<usuario>\.cxx\` y activa `CMAKE_OBJECT_PATH_MAX`. Sin él,
+la compilación falla con "ninja: error: mkdir" o "Filename longer than 260 characters". Se aplica solo en cada prebuild.
 Las dependencias se instalan siempre con `npx expo install <paquete>`.
 
 Después de cambiar `app.json` o el módulo `modules/servicio-voz` (permisos, fuentes, servicio) hay que volver a compilar
