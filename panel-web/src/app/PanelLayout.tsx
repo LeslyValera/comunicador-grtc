@@ -11,6 +11,7 @@ import {
   IconoSalir,
 } from '../shared/components/Iconos'
 import { useAuth } from '../features/auth/context/AuthContext'
+import PiePagina from '../shared/components/PiePagina'
 import estilos from './PanelLayout.module.css'
 
 interface Opcion {
@@ -97,9 +98,12 @@ export default function PanelLayout() {
         </div>
       </Layout.Sider>
 
-      <Layout.Content className={estilos.contenido}>
-        <Outlet />
-      </Layout.Content>
+      <Layout className={estilos.principal}>
+        <Layout.Content className={estilos.contenido}>
+          <Outlet />
+        </Layout.Content>
+        <PiePagina />
+      </Layout>
     </Layout>
   )
 }

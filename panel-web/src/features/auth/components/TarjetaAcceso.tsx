@@ -1,6 +1,7 @@
 import { Card, Typography } from 'antd'
 import type { ReactNode } from 'react'
 import { IconoRadio } from '../../../shared/components/Iconos'
+import PiePagina from '../../../shared/components/PiePagina'
 import estilos from './TarjetaAcceso.module.css'
 
 interface Props {
@@ -32,6 +33,7 @@ export default function TarjetaAcceso({ titulo, subtitulo, aviso, children }: Pr
           </p>
         )}
       </Card>
+      <PiePagina />
     </div>
   )
 }

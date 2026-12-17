@@ -1,8 +1,9 @@
 .pagina {
   display: grid;
+  grid-template-rows: 1fr auto;
   place-items: center;
   min-height: 100vh;
-  padding: 16px;
+  padding: 16px 16px 0;
 }
 
 .tarjeta {
